@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Хэрэв чи бүх хуудсандаа ижил фонт ашиглахыг хүсвэл үлдээж болно */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  /* Vite-ийн "display: flex" болон "place-items: center"-ийг заавал устгаарай */
+}
